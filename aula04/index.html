@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yuri Eduardo Mendes Araujo — Programação Web I</title>
+</head>
+<body id="pagina-perfil">
+
+  <header id="cabecalho-principal">
+    <h1>Yuri Eduardo Mendes Araujo</h1>
+
+
+
+
+
+    <figure>
+      <img src="img/logo.png"
+           alt="Logomarca Academia e Qualidade de Vida: homem levantando um halter, batimento cardíaco e coração em vermelho, branco e preto" 
+           width="400" height="150">
+      <figcaption>Logomarca do projeto academia e qualidade de vida.</figcaption>
+    </figure>
+
+
+
+
+
+
+    <nav id="menu-principal">
+      <ul>
+        <li><a href="#sobre" class="link-nav">Sobre mim</a></li>
+        <li><a href="#habilidades" class="link-nav">O que já sei</a></li>
+        <li><a href="#dados" class="link-nav">Dados do meu tema</a></li>
+        <li><a href="#contato" class="link-nav">Contato</a></li>
+        <li><a href="#inscricao" class="link-nav">Inscrição na academia</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+
+  
+
+  <section id="sobre" class="secao">
+    <h2>Sobre mim</h2>
+
+    <p>
+      Sou estudante do <strong>Bacharelado em Sistemas de Informação</strong> no
+      IF Goiano — Campus Ceres, atualmente no 4º período, e moro em Ceres.
+      Gosto de programar e de ver as coisas funcionando de verdade.
+    </p>
+
+    <p>
+      Escolhi SI porque o curso é um <em>grande</em> panorama da área de TI.
+      A ideia é <strong>terminar o curso e me aprofundar na área que eu mais gostar</strong>.
+      Meu interesse começou quando comprei meu primeiro notebook: foi ali que
+      percebi que gostava disso, entre programar, jogar e explorar o computador.
+    </p>
+
+    <h3>Minha trajetória</h3>
+
+    <p>
+      Fiz o ensino médio no próprio IF Goiano — Campus Ceres, junto com o
+      <strong>curso técnico em TI</strong>. Tenho alguns projetos e, ultimamente,
+      estou criando um sistema para uma academia de karatê. Quero dedicar cada vez
+      mais tempo aos estudos e aos meus projetos. Fora da faculdade, trabalho com
+      material cirúrgico: preparo e envio o material para o médico fazer a
+      cirurgia (na maioria das vezes de traumatologia) e, quando precisa, também
+      entro em campo como instrumentador. Faço plantões nos finais de semana.
+    </p>
+  </section>
+
+  <section id="habilidades" class="secao">
+    <h2>O que já sei</h2>
+
+    <ul>
+      <li>Docker</li>
+      <li>PHP</li>
+      <li>Java</li>
+      <li>Bootstrap</li>
+    </ul>
+
+    <h3>Como aprendo melhor</h3>
+
+    <ol>
+      <li>Leio e procuro entender o básico</li>
+      <li>Pratico e entrego um resultado do que entendi</li>
+      <li>Verifico erros e pontos de melhoria no que fiz</li>
+      <li>Faço as manutenções anotadas na etapa anterior</li>
+    </ol>
+
+    <dl>
+      <dt>Semântica HTML</dt>
+      <dd>Usar cada elemento pelo seu significado, não pela sua aparência padrão.</dd>
+      <dt>Responsividade</dt>
+      <dd>Capacidade de um layout se adaptar a diferentes tamanhos de tela.</dd>
+    </dl>
+  </section>
+
+  <section id="dados" class="secao">
+    <h2 id="titulo-dados">Dados do meu tema: academia e qualidade de vida</h2>
+
+    <table>
+      <caption>
+        Recomendações de atividade física por faixa etária (OMS, Diretrizes de 2020)
+      </caption>
+      <thead>
+        <tr>
+          <th>Faixa etária</th>
+          <th>Atividade aeróbica</th>
+          <th>Fortalecimento muscular e outras</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Crianças e adolescentes (5 a 17 anos)</td>
+          <td>Média de 60 minutos por dia, em intensidade moderada a vigorosa</td>
+          <td>Atividades vigorosas e de fortalecimento de músculos e ossos, pelo menos 3 dias por semana</td>
+        </tr>
+        <tr class="linha-destaque">
+          <td>Adultos (18 a 64 anos)</td>
+          <td>150 a 300 minutos por semana (moderada) ou 75 a 150 minutos por semana (vigorosa)</td>
+          <td>Fortalecimento muscular de intensidade moderada ou maior, pelo menos 2 dias por semana</td>
+        </tr>
+        <tr>
+          <td>Idosos (65 anos ou mais)</td>
+          <td>Mesmas metas dos adultos</td>
+          <td>Fortalecimento muscular 2 dias por semana e treino de equilíbrio e funcionalidade, pelo menos 3 dias por semana</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="contato" class="secao">
+    <h2>Contato</h2>
+
+    <p>
+      Veja meu trabalho no
+      <a href="https://github.com/Yuriedu27" target="_blank">meu perfil no GitHub</a>.
+    </p>
+
+    <p>
+      Conheça o
+      <a href="https://www.ifgoiano.edu.br/home/index.php/ceres"
+         target="_blank">IF Goiano — Campus Ceres</a>.
+    </p>
+
+    <p>
+      Fale comigo por e-mail:
+      <a href="mailto:yuri.araujo@estudante.ifgoiano.edu.br">yuri.araujo@estudante.ifgoiano.edu.br</a>.
+    </p>
+
+    <form id="form-contato" action="https://httpbin.org/post" method="post">
+      <fieldset>
+        <legend>Envie uma mensagem</legend>
+
+        <p>
+          <label for="contato-nome">Seu nome</label><br>
+          <input type="text" id="contato-nome" name="nome"
+                 placeholder="Ex: Maria Silva"
+                 minlength="3" required>
+        </p>
+
+        <p>
+          <label for="contato-email">Seu e-mail</label><br>
+          <input type="email" id="contato-email" name="email"
+                 placeholder="voce@exemplo.com" required>
+        </p>
+
+        <p>
+          <label for="contato-mensagem">Mensagem</label><br>
+          <textarea id="contato-mensagem" name="mensagem" rows="5" cols="40"
+                    placeholder="Escreva sua mensagem aqui"
+                    minlength="10" required></textarea>
+        </p>
+
+        <button type="submit">Enviar mensagem</button>
+      </fieldset>
+    </form>
+  </section>
+
+  <section id="inscricao" class="secao">
+    <h2>Inscrição na academia</h2>
+
+    <p>
+      Preencha o formulário abaixo para se inscrever na academia e escolher a
+      modalidade, o turno e os seus objetivos de treino.
+    </p>
+
+    <form id="form-inscricao" action="https://httpbin.org/post" method="post">
+
+      <fieldset>
+        <legend>Dados pessoais</legend>
+
+        <p>
+          <label for="insc-nome">Nome completo</label><br>
+          <input type="text" id="insc-nome" name="nome"
+                 minlength="5" maxlength="80" required>
+        </p>
+
+        <p>
+          <label for="insc-email">E-mail</label><br>
+          <input type="email" id="insc-email" name="email"
+                 placeholder="voce@exemplo.com" required>
+        </p>
+
+        <p>
+          <label for="insc-telefone">Telefone (com DDD)</label><br>
+          <input type="tel" id="insc-telefone" name="telefone"
+                 pattern="\(\d{2}\)\s?\d{4,5}-\d{4}"
+                 placeholder="(62) 99999-0000"
+                 title="Formato: (DD) 99999-0000"
+                 required>
+        </p>
+
+        <p>
+          <label for="insc-nascimento">Data de nascimento</label><br>
+          <input type="date" id="insc-nascimento" name="nascimento"
+                 min="1930-01-01" max="2021-12-31" required>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Plano e treino</legend>
+
+        <p>
+          <label for="insc-modalidade">Modalidade</label><br>
+          <select id="insc-modalidade" name="modalidade" required>
+            <option value="">Selecione uma modalidade</option>
+            <option value="musculacao">Musculação</option>
+            <option value="karate">Karatê</option>
+            <option value="funcional">Treino funcional</option>
+            <option value="alongamento">Alongamento e mobilidade</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="insc-dias">Dias de treino por semana</label><br>
+          <input type="number" id="insc-dias" name="dias_semana"
+                 min="1" max="7" required>
+        </p>
+
+        <fieldset>
+          <legend>Turno preferido</legend>
+          <p>
+            <input type="radio" id="turno-manha" name="turno" value="manha" required>
+            <label for="turno-manha">Manhã</label>
+          </p>
+          <p>
+            <input type="radio" id="turno-tarde" name="turno" value="tarde">
+            <label for="turno-tarde">Tarde</label>
+          </p>
+          <p>
+            <input type="radio" id="turno-noite" name="turno" value="noite">
+            <label for="turno-noite">Noite</label>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Objetivos (marque quantos quiser)</legend>
+          <p>
+            <input type="checkbox" id="obj-saude" name="objetivos" value="saude">
+            <label for="obj-saude">Saúde e qualidade de vida</label>
+          </p>
+          <p>
+            <input type="checkbox" id="obj-forca" name="objetivos" value="forca">
+            <label for="obj-forca">Ganho de força e massa muscular</label>
+          </p>
+          <p>
+            <input type="checkbox" id="obj-peso" name="objetivos" value="emagrecimento">
+            <label for="obj-peso">Emagrecimento</label>
+          </p>
+          <p>
+            <input type="checkbox" id="obj-defesa" name="objetivos" value="defesa-pessoal">
+            <label for="obj-defesa">Defesa pessoal</label>
+          </p>
+        </fieldset>
+      </fieldset>
+
+      <button type="submit">Enviar inscrição</button>
+    </form>
+  </section>
+
+</body>
+</html>
