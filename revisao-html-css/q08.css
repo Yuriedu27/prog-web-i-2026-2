@@ -1,0 +1,13 @@
+/* Q8 - Posicionamento fixo e z-index */
+
+.topo {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 999;
+    background: blue;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    text-decoration: none;
+}

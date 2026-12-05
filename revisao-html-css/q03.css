@@ -1,0 +1,20 @@
+/* Q3 - Seletores CSS básicos */
+
+#titulo-principal {
+    color: navy;
+    font-family: Arial, sans-serif;
+}
+
+.destaque {
+    background-color: lightyellow;
+    font-weight: bold;
+}
+
+/* Parágrafos comuns: todos os p que não têm a classe destaque */
+p:not(.destaque) {
+    line-height: 1.6;
+}
+
+a:hover {
+    color: red;
+}

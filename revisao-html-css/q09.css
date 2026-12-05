@@ -1,0 +1,29 @@
+/* Q9 - Formulário acessível */
+
+.formulario {
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+.formulario label {
+    display: block;
+    margin-top: 15px;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+    outline: 2px solid blue;
+}
+
+.formulario button {
+    margin-top: 15px;
+}

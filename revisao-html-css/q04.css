@@ -1,0 +1,11 @@
+/* Q4 - Box model na prática */
+
+.caixa {
+    box-sizing: border-box;
+    width: 300px;
+    height: 120px;
+    padding: 20px;
+    margin: 40px auto;
+    border: 2px solid blue;
+    text-align: center;
+}

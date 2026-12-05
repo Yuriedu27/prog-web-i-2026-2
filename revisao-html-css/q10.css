@@ -1,0 +1,56 @@
+/* Q10 - Layout de página completa */
+
+body {
+    margin: 0;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: steelblue;
+    color: white;
+    padding: 20px;
+}
+
+.cabecalho h1 {
+    margin: 0;
+}
+
+.cabecalho nav {
+    display: flex;
+    gap: 20px;
+}
+
+.cabecalho a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Container central: limita a largura e divide em coluna principal + aside */
+.conteudo {
+    display: flex;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.principal {
+    box-sizing: border-box;
+    width: 70%;
+    padding: 20px;
+}
+
+.lateral {
+    box-sizing: border-box;
+    width: 30%;
+    padding: 20px;
+    background: #eee;
+}
+
+.rodape {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 20px;
+}

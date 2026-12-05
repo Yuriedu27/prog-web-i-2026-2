@@ -1,0 +1,32 @@
+/* Q5 - Herança e cascata */
+
+/*
+    Resposta: o parágrafo dentro do <article> terá a cor navy (azul-marinho).
+
+    Justificativa: nem o p nem o article declaram color, então o p herda a cor
+    do elemento pai (article), que por sua vez herda do main. O main declara
+    color: navy, e essa herança vem de um ancestral mais próximo do p do que o
+    body (black). A cor do body só chegaria ao p se o main não tivesse color.
+*/
+body {
+    color: black;
+    font-size: 16px;
+}
+
+main {
+    color: navy;
+}
+
+article {
+    /* sem color declarada */
+}
+
+p {
+    /* sem color declarada */
+}
+
+/* Nova regra: deixa só o parágrafo com a classe vermelho em vermelho,
+   sem alterar nenhuma das regras acima. */
+.vermelho {
+    color: red;
+}
