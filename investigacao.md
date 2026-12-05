@@ -19,7 +19,7 @@ A primeira requisição foi o documento `index.php`, com o método GET e o statu
 Apareceram vários tipos:
 - CSS (stylesheet): bootstrap.min.css, template-verde.css, font-awesome.min.css, entre outros, 9 arquivos no total
 - JavaScript (script): bootstrap.min.js, jquery.cookie.min.js, template.min.js
-- Imagens: png, jpeg, gif e svg+xml (banners, notcias, bandeiras dos idiomas, ícones das redes sociais)
+- Imagens: png, jpeg, gif e svg+xml (banners, notícias, bandeiras dos idiomas, ícones das redes sociais)
 - Fontes (font): arquivos .woff como opensans-400-webfont.woff e Simple-Line-Icons.woff2
 - Ícone da aba: favicon.ico (tipo x-icon)
 
